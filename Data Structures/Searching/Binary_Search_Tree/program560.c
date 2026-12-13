@@ -13,8 +13,7 @@ struct node
 typedef struct node NODE;
 typedef struct node* PNODE;
 typedef struct node** PPNODE;
-
-// L    D   R   
+ 
 void Inorder(PNODE first)
 {
     if(first != NULL)
@@ -24,8 +23,7 @@ void Inorder(PNODE first)
         Inorder(first->rchild);
     }
 }
-
-//   D  L  R   
+ 
 void Preorder(PNODE first)
 {
     if(first != NULL)
@@ -35,8 +33,7 @@ void Preorder(PNODE first)
         Preorder(first->rchild);
     }
 }
-
-//   L  R   D   
+ 
 void Postorder(PNODE first)
 {
     if(first != NULL)
